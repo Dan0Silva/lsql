@@ -1,0 +1,36 @@
+# Binários e artefatos de build
+bin/
+lsql
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Testes e cobertura (Go)
+*.test
+*.out
+coverage.html
+
+# Bancos de dados SQLite locais
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+*.sqlite3-journal
+*.sqlite3-wal
+*.sqlite3-shm
+
+# Variáveis de ambiente locais
+.env
+.env.local
+
+# Editores, IDEs e arquivos de sistema
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
